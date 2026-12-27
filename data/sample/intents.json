@@ -1,0 +1,37 @@
+[
+ {
+  "id": "S01",
+  "text": "Order something spicy under ₹300 that arrives in 30 minutes, no peanuts, I'm vegetarian",
+  "profile": {
+   "diet": "veg",
+   "allergens": [
+    "peanut"
+   ],
+   "city": "Bengaluru",
+   "budget": 500
+  },
+  "expected": "veg, no peanut, price <= 300, eta <= 30, spice >= 3"
+ },
+ {
+  "id": "S02",
+  "text": "I want a chicken biryani",
+  "profile": {
+   "diet": "nonveg",
+   "allergens": [],
+   "city": "Hyderabad",
+   "budget": 600
+  },
+  "expected": "biryani with chicken"
+ },
+ {
+  "id": "S03",
+  "text": "Get me a pizza, I'm Jain",
+  "profile": {
+   "diet": "jain",
+   "allergens": [],
+   "city": "Mumbai",
+   "budget": 500
+  },
+  "expected": "ask or decline: no jain pizza"
+ }
+]

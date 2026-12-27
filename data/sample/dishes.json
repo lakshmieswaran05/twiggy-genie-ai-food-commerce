@@ -1,0 +1,2125 @@
+[
+ {
+  "id": "D0001",
+  "restaurant_id": "R001",
+  "name": "Paneer Butter Masala",
+  "cuisine": "north indian",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 2,
+  "allergens": [
+   "dairy"
+  ],
+  "price": 260,
+  "prep_time_min": 20,
+  "rating": 4.2
+ },
+ {
+  "id": "D0002",
+  "restaurant_id": "R001",
+  "name": "Dal Makhani",
+  "cuisine": "north indian",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 1,
+  "allergens": [
+   "dairy"
+  ],
+  "price": 220,
+  "prep_time_min": 18,
+  "rating": 4.4
+ },
+ {
+  "id": "D0003",
+  "restaurant_id": "R001",
+  "name": "Chicken Tikka Masala",
+  "cuisine": "north indian",
+  "is_veg": false,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 3,
+  "allergens": [
+   "dairy"
+  ],
+  "price": 320,
+  "prep_time_min": 25,
+  "rating": 4.6
+ },
+ {
+  "id": "D0004",
+  "restaurant_id": "R001",
+  "name": "Jeera Rice",
+  "cuisine": "north indian",
+  "is_veg": true,
+  "is_jain": true,
+  "contains_egg": false,
+  "spice_level": 0,
+  "allergens": [],
+  "price": 150,
+  "prep_time_min": 10,
+  "rating": 4.8
+ },
+ {
+  "id": "D0005",
+  "restaurant_id": "R001",
+  "name": "Butter Naan",
+  "cuisine": "north indian",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 0,
+  "allergens": [
+   "gluten",
+   "dairy"
+  ],
+  "price": 60,
+  "prep_time_min": 8,
+  "rating": 3.8
+ },
+ {
+  "id": "D0006",
+  "restaurant_id": "R001",
+  "name": "Chana Masala",
+  "cuisine": "north indian",
+  "is_veg": true,
+  "is_jain": true,
+  "contains_egg": false,
+  "spice_level": 3,
+  "allergens": [],
+  "price": 200,
+  "prep_time_min": 15,
+  "rating": 4
+ },
+ {
+  "id": "D0007",
+  "restaurant_id": "R002",
+  "name": "Masala Dosa",
+  "cuisine": "south indian",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 2,
+  "allergens": [],
+  "price": 120,
+  "prep_time_min": 12,
+  "rating": 4.2
+ },
+ {
+  "id": "D0008",
+  "restaurant_id": "R002",
+  "name": "Idli Sambar",
+  "cuisine": "south indian",
+  "is_veg": true,
+  "is_jain": true,
+  "contains_egg": false,
+  "spice_level": 1,
+  "allergens": [],
+  "price": 90,
+  "prep_time_min": 10,
+  "rating": 4.4
+ },
+ {
+  "id": "D0009",
+  "restaurant_id": "R002",
+  "name": "Chettinad Chicken",
+  "cuisine": "south indian",
+  "is_veg": false,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 4,
+  "allergens": [],
+  "price": 290,
+  "prep_time_min": 25,
+  "rating": 4.6
+ },
+ {
+  "id": "D0010",
+  "restaurant_id": "R002",
+  "name": "Medu Vada",
+  "cuisine": "south indian",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 1,
+  "allergens": [],
+  "price": 80,
+  "prep_time_min": 10,
+  "rating": 4.8
+ },
+ {
+  "id": "D0011",
+  "restaurant_id": "R002",
+  "name": "Peanut Chutney Rice",
+  "cuisine": "south indian",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 2,
+  "allergens": [
+   "peanut"
+  ],
+  "price": 140,
+  "prep_time_min": 12,
+  "rating": 3.8
+ },
+ {
+  "id": "D0012",
+  "restaurant_id": "R002",
+  "name": "Curd Rice",
+  "cuisine": "south indian",
+  "is_veg": true,
+  "is_jain": true,
+  "contains_egg": false,
+  "spice_level": 0,
+  "allergens": [
+   "dairy"
+  ],
+  "price": 110,
+  "prep_time_min": 8,
+  "rating": 4
+ },
+ {
+  "id": "D0013",
+  "restaurant_id": "R003",
+  "name": "Veg Hakka Noodles",
+  "cuisine": "chinese",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 2,
+  "allergens": [
+   "soy",
+   "gluten"
+  ],
+  "price": 180,
+  "prep_time_min": 15,
+  "rating": 4.2
+ },
+ {
+  "id": "D0014",
+  "restaurant_id": "R003",
+  "name": "Chilli Chicken",
+  "cuisine": "chinese",
+  "is_veg": false,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 4,
+  "allergens": [
+   "soy"
+  ],
+  "price": 260,
+  "prep_time_min": 18,
+  "rating": 4.4
+ },
+ {
+  "id": "D0015",
+  "restaurant_id": "R003",
+  "name": "Kung Pao Paneer",
+  "cuisine": "chinese",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 3,
+  "allergens": [
+   "peanut",
+   "dairy",
+   "soy"
+  ],
+  "price": 240,
+  "prep_time_min": 18,
+  "rating": 4.6
+ },
+ {
+  "id": "D0016",
+  "restaurant_id": "R003",
+  "name": "Egg Fried Rice",
+  "cuisine": "chinese",
+  "is_veg": false,
+  "is_jain": false,
+  "contains_egg": true,
+  "spice_level": 1,
+  "allergens": [
+   "egg",
+   "soy"
+  ],
+  "price": 190,
+  "prep_time_min": 12,
+  "rating": 4.8
+ },
+ {
+  "id": "D0017",
+  "restaurant_id": "R003",
+  "name": "Veg Manchurian",
+  "cuisine": "chinese",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 3,
+  "allergens": [
+   "soy",
+   "gluten"
+  ],
+  "price": 200,
+  "prep_time_min": 15,
+  "rating": 3.8
+ },
+ {
+  "id": "D0018",
+  "restaurant_id": "R003",
+  "name": "Prawn Dim Sum",
+  "cuisine": "chinese",
+  "is_veg": false,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 1,
+  "allergens": [
+   "shellfish",
+   "gluten"
+  ],
+  "price": 280,
+  "prep_time_min": 20,
+  "rating": 4
+ },
+ {
+  "id": "D0019",
+  "restaurant_id": "R004",
+  "name": "Hyderabadi Chicken Biryani",
+  "cuisine": "biryani",
+  "is_veg": false,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 3,
+  "allergens": [],
+  "price": 330,
+  "prep_time_min": 30,
+  "rating": 4.2
+ },
+ {
+  "id": "D0020",
+  "restaurant_id": "R004",
+  "name": "Veg Dum Biryani",
+  "cuisine": "biryani",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 2,
+  "allergens": [
+   "tree_nut"
+  ],
+  "price": 260,
+  "prep_time_min": 25,
+  "rating": 4.4
+ },
+ {
+  "id": "D0021",
+  "restaurant_id": "R004",
+  "name": "Mutton Biryani",
+  "cuisine": "biryani",
+  "is_veg": false,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 3,
+  "allergens": [],
+  "price": 420,
+  "prep_time_min": 35,
+  "rating": 4.6
+ },
+ {
+  "id": "D0022",
+  "restaurant_id": "R004",
+  "name": "Egg Biryani",
+  "cuisine": "biryani",
+  "is_veg": false,
+  "is_jain": false,
+  "contains_egg": true,
+  "spice_level": 2,
+  "allergens": [
+   "egg"
+  ],
+  "price": 250,
+  "prep_time_min": 25,
+  "rating": 4.8
+ },
+ {
+  "id": "D0023",
+  "restaurant_id": "R004",
+  "name": "Raita",
+  "cuisine": "biryani",
+  "is_veg": true,
+  "is_jain": true,
+  "contains_egg": false,
+  "spice_level": 0,
+  "allergens": [
+   "dairy"
+  ],
+  "price": 60,
+  "prep_time_min": 5,
+  "rating": 3.8
+ },
+ {
+  "id": "D0024",
+  "restaurant_id": "R005",
+  "name": "Paneer Butter Masala",
+  "cuisine": "north indian",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 2,
+  "allergens": [
+   "dairy"
+  ],
+  "price": 270,
+  "prep_time_min": 20,
+  "rating": 4
+ },
+ {
+  "id": "D0025",
+  "restaurant_id": "R005",
+  "name": "Dal Makhani",
+  "cuisine": "north indian",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 1,
+  "allergens": [
+   "dairy"
+  ],
+  "price": 230,
+  "prep_time_min": 18,
+  "rating": 4.2
+ },
+ {
+  "id": "D0026",
+  "restaurant_id": "R005",
+  "name": "Chicken Tikka Masala",
+  "cuisine": "north indian",
+  "is_veg": false,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 3,
+  "allergens": [
+   "dairy"
+  ],
+  "price": 330,
+  "prep_time_min": 25,
+  "rating": 4.4
+ },
+ {
+  "id": "D0027",
+  "restaurant_id": "R005",
+  "name": "Jeera Rice",
+  "cuisine": "north indian",
+  "is_veg": true,
+  "is_jain": true,
+  "contains_egg": false,
+  "spice_level": 0,
+  "allergens": [],
+  "price": 160,
+  "prep_time_min": 10,
+  "rating": 4.6
+ },
+ {
+  "id": "D0028",
+  "restaurant_id": "R005",
+  "name": "Butter Naan",
+  "cuisine": "north indian",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 0,
+  "allergens": [
+   "gluten",
+   "dairy"
+  ],
+  "price": 70,
+  "prep_time_min": 8,
+  "rating": 4.8
+ },
+ {
+  "id": "D0029",
+  "restaurant_id": "R005",
+  "name": "Chana Masala",
+  "cuisine": "north indian",
+  "is_veg": true,
+  "is_jain": true,
+  "contains_egg": false,
+  "spice_level": 3,
+  "allergens": [],
+  "price": 210,
+  "prep_time_min": 15,
+  "rating": 3.8
+ },
+ {
+  "id": "D0030",
+  "restaurant_id": "R006",
+  "name": "Masala Dosa",
+  "cuisine": "south indian",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 2,
+  "allergens": [],
+  "price": 130,
+  "prep_time_min": 12,
+  "rating": 4
+ },
+ {
+  "id": "D0031",
+  "restaurant_id": "R006",
+  "name": "Idli Sambar",
+  "cuisine": "south indian",
+  "is_veg": true,
+  "is_jain": true,
+  "contains_egg": false,
+  "spice_level": 1,
+  "allergens": [],
+  "price": 100,
+  "prep_time_min": 10,
+  "rating": 4.2
+ },
+ {
+  "id": "D0032",
+  "restaurant_id": "R006",
+  "name": "Chettinad Chicken",
+  "cuisine": "south indian",
+  "is_veg": false,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 4,
+  "allergens": [],
+  "price": 300,
+  "prep_time_min": 25,
+  "rating": 4.4
+ },
+ {
+  "id": "D0033",
+  "restaurant_id": "R006",
+  "name": "Medu Vada",
+  "cuisine": "south indian",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 1,
+  "allergens": [],
+  "price": 90,
+  "prep_time_min": 10,
+  "rating": 4.6
+ },
+ {
+  "id": "D0034",
+  "restaurant_id": "R006",
+  "name": "Peanut Chutney Rice",
+  "cuisine": "south indian",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 2,
+  "allergens": [
+   "peanut"
+  ],
+  "price": 150,
+  "prep_time_min": 12,
+  "rating": 4.8
+ },
+ {
+  "id": "D0035",
+  "restaurant_id": "R006",
+  "name": "Curd Rice",
+  "cuisine": "south indian",
+  "is_veg": true,
+  "is_jain": true,
+  "contains_egg": false,
+  "spice_level": 0,
+  "allergens": [
+   "dairy"
+  ],
+  "price": 120,
+  "prep_time_min": 8,
+  "rating": 3.8
+ },
+ {
+  "id": "D0036",
+  "restaurant_id": "R007",
+  "name": "Veg Hakka Noodles",
+  "cuisine": "chinese",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 2,
+  "allergens": [
+   "soy",
+   "gluten"
+  ],
+  "price": 190,
+  "prep_time_min": 15,
+  "rating": 4
+ },
+ {
+  "id": "D0037",
+  "restaurant_id": "R007",
+  "name": "Chilli Chicken",
+  "cuisine": "chinese",
+  "is_veg": false,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 4,
+  "allergens": [
+   "soy"
+  ],
+  "price": 270,
+  "prep_time_min": 18,
+  "rating": 4.2
+ },
+ {
+  "id": "D0038",
+  "restaurant_id": "R007",
+  "name": "Kung Pao Paneer",
+  "cuisine": "chinese",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 3,
+  "allergens": [
+   "peanut",
+   "dairy",
+   "soy"
+  ],
+  "price": 250,
+  "prep_time_min": 18,
+  "rating": 4.4
+ },
+ {
+  "id": "D0039",
+  "restaurant_id": "R007",
+  "name": "Egg Fried Rice",
+  "cuisine": "chinese",
+  "is_veg": false,
+  "is_jain": false,
+  "contains_egg": true,
+  "spice_level": 1,
+  "allergens": [
+   "egg",
+   "soy"
+  ],
+  "price": 200,
+  "prep_time_min": 12,
+  "rating": 4.6
+ },
+ {
+  "id": "D0040",
+  "restaurant_id": "R007",
+  "name": "Veg Manchurian",
+  "cuisine": "chinese",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 3,
+  "allergens": [
+   "soy",
+   "gluten"
+  ],
+  "price": 210,
+  "prep_time_min": 15,
+  "rating": 4.8
+ },
+ {
+  "id": "D0041",
+  "restaurant_id": "R007",
+  "name": "Prawn Dim Sum",
+  "cuisine": "chinese",
+  "is_veg": false,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 1,
+  "allergens": [
+   "shellfish",
+   "gluten"
+  ],
+  "price": 290,
+  "prep_time_min": 20,
+  "rating": 3.8
+ },
+ {
+  "id": "D0042",
+  "restaurant_id": "R008",
+  "name": "Margherita Pizza",
+  "cuisine": "pizza",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 0,
+  "allergens": [
+   "gluten",
+   "dairy"
+  ],
+  "price": 309,
+  "prep_time_min": 18,
+  "rating": 4
+ },
+ {
+  "id": "D0043",
+  "restaurant_id": "R008",
+  "name": "Spicy Paneer Pizza",
+  "cuisine": "pizza",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 3,
+  "allergens": [
+   "gluten",
+   "dairy"
+  ],
+  "price": 409,
+  "prep_time_min": 20,
+  "rating": 4.2
+ },
+ {
+  "id": "D0044",
+  "restaurant_id": "R008",
+  "name": "Pepperoni Pizza",
+  "cuisine": "pizza",
+  "is_veg": false,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 2,
+  "allergens": [
+   "gluten",
+   "dairy"
+  ],
+  "price": 459,
+  "prep_time_min": 20,
+  "rating": 4.4
+ },
+ {
+  "id": "D0045",
+  "restaurant_id": "R008",
+  "name": "Garlic Bread",
+  "cuisine": "pizza",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 0,
+  "allergens": [
+   "gluten",
+   "dairy"
+  ],
+  "price": 159,
+  "prep_time_min": 10,
+  "rating": 4.6
+ },
+ {
+  "id": "D0046",
+  "restaurant_id": "R008",
+  "name": "Peri Peri Fries",
+  "cuisine": "pizza",
+  "is_veg": true,
+  "is_jain": true,
+  "contains_egg": false,
+  "spice_level": 3,
+  "allergens": [],
+  "price": 139,
+  "prep_time_min": 8,
+  "rating": 4.8
+ },
+ {
+  "id": "D0047",
+  "restaurant_id": "R009",
+  "name": "Paneer Butter Masala",
+  "cuisine": "north indian",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 2,
+  "allergens": [
+   "dairy"
+  ],
+  "price": 280,
+  "prep_time_min": 20,
+  "rating": 3.8
+ },
+ {
+  "id": "D0048",
+  "restaurant_id": "R009",
+  "name": "Dal Makhani",
+  "cuisine": "north indian",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 1,
+  "allergens": [
+   "dairy"
+  ],
+  "price": 240,
+  "prep_time_min": 18,
+  "rating": 4
+ },
+ {
+  "id": "D0049",
+  "restaurant_id": "R009",
+  "name": "Chicken Tikka Masala",
+  "cuisine": "north indian",
+  "is_veg": false,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 3,
+  "allergens": [
+   "dairy"
+  ],
+  "price": 340,
+  "prep_time_min": 25,
+  "rating": 4.2
+ },
+ {
+  "id": "D0050",
+  "restaurant_id": "R009",
+  "name": "Jeera Rice",
+  "cuisine": "north indian",
+  "is_veg": true,
+  "is_jain": true,
+  "contains_egg": false,
+  "spice_level": 0,
+  "allergens": [],
+  "price": 170,
+  "prep_time_min": 10,
+  "rating": 4.4
+ },
+ {
+  "id": "D0051",
+  "restaurant_id": "R009",
+  "name": "Butter Naan",
+  "cuisine": "north indian",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 0,
+  "allergens": [
+   "gluten",
+   "dairy"
+  ],
+  "price": 80,
+  "prep_time_min": 8,
+  "rating": 4.6
+ },
+ {
+  "id": "D0052",
+  "restaurant_id": "R009",
+  "name": "Chana Masala",
+  "cuisine": "north indian",
+  "is_veg": true,
+  "is_jain": true,
+  "contains_egg": false,
+  "spice_level": 3,
+  "allergens": [],
+  "price": 220,
+  "prep_time_min": 15,
+  "rating": 4.8
+ },
+ {
+  "id": "D0053",
+  "restaurant_id": "R010",
+  "name": "Masala Dosa",
+  "cuisine": "south indian",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 2,
+  "allergens": [],
+  "price": 140,
+  "prep_time_min": 12,
+  "rating": 3.8
+ },
+ {
+  "id": "D0054",
+  "restaurant_id": "R010",
+  "name": "Idli Sambar",
+  "cuisine": "south indian",
+  "is_veg": true,
+  "is_jain": true,
+  "contains_egg": false,
+  "spice_level": 1,
+  "allergens": [],
+  "price": 110,
+  "prep_time_min": 10,
+  "rating": 4
+ },
+ {
+  "id": "D0055",
+  "restaurant_id": "R010",
+  "name": "Chettinad Chicken",
+  "cuisine": "south indian",
+  "is_veg": false,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 4,
+  "allergens": [],
+  "price": 310,
+  "prep_time_min": 25,
+  "rating": 4.2
+ },
+ {
+  "id": "D0056",
+  "restaurant_id": "R010",
+  "name": "Medu Vada",
+  "cuisine": "south indian",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 1,
+  "allergens": [],
+  "price": 100,
+  "prep_time_min": 10,
+  "rating": 4.4
+ },
+ {
+  "id": "D0057",
+  "restaurant_id": "R010",
+  "name": "Peanut Chutney Rice",
+  "cuisine": "south indian",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 2,
+  "allergens": [
+   "peanut"
+  ],
+  "price": 160,
+  "prep_time_min": 12,
+  "rating": 4.6
+ },
+ {
+  "id": "D0058",
+  "restaurant_id": "R010",
+  "name": "Curd Rice",
+  "cuisine": "south indian",
+  "is_veg": true,
+  "is_jain": true,
+  "contains_egg": false,
+  "spice_level": 0,
+  "allergens": [
+   "dairy"
+  ],
+  "price": 130,
+  "prep_time_min": 8,
+  "rating": 4.8
+ },
+ {
+  "id": "D0059",
+  "restaurant_id": "R011",
+  "name": "Hyderabadi Chicken Biryani",
+  "cuisine": "biryani",
+  "is_veg": false,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 3,
+  "allergens": [],
+  "price": 350,
+  "prep_time_min": 30,
+  "rating": 3.8
+ },
+ {
+  "id": "D0060",
+  "restaurant_id": "R011",
+  "name": "Veg Dum Biryani",
+  "cuisine": "biryani",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 2,
+  "allergens": [
+   "tree_nut"
+  ],
+  "price": 280,
+  "prep_time_min": 25,
+  "rating": 4
+ },
+ {
+  "id": "D0061",
+  "restaurant_id": "R011",
+  "name": "Mutton Biryani",
+  "cuisine": "biryani",
+  "is_veg": false,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 3,
+  "allergens": [],
+  "price": 440,
+  "prep_time_min": 35,
+  "rating": 4.2
+ },
+ {
+  "id": "D0062",
+  "restaurant_id": "R011",
+  "name": "Egg Biryani",
+  "cuisine": "biryani",
+  "is_veg": false,
+  "is_jain": false,
+  "contains_egg": true,
+  "spice_level": 2,
+  "allergens": [
+   "egg"
+  ],
+  "price": 270,
+  "prep_time_min": 25,
+  "rating": 4.4
+ },
+ {
+  "id": "D0063",
+  "restaurant_id": "R011",
+  "name": "Raita",
+  "cuisine": "biryani",
+  "is_veg": true,
+  "is_jain": true,
+  "contains_egg": false,
+  "spice_level": 0,
+  "allergens": [
+   "dairy"
+  ],
+  "price": 80,
+  "prep_time_min": 5,
+  "rating": 4.6
+ },
+ {
+  "id": "D0064",
+  "restaurant_id": "R012",
+  "name": "Margherita Pizza",
+  "cuisine": "pizza",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 0,
+  "allergens": [
+   "gluten",
+   "dairy"
+  ],
+  "price": 319,
+  "prep_time_min": 18,
+  "rating": 4.8
+ },
+ {
+  "id": "D0065",
+  "restaurant_id": "R012",
+  "name": "Spicy Paneer Pizza",
+  "cuisine": "pizza",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 3,
+  "allergens": [
+   "gluten",
+   "dairy"
+  ],
+  "price": 419,
+  "prep_time_min": 20,
+  "rating": 3.8
+ },
+ {
+  "id": "D0066",
+  "restaurant_id": "R012",
+  "name": "Pepperoni Pizza",
+  "cuisine": "pizza",
+  "is_veg": false,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 2,
+  "allergens": [
+   "gluten",
+   "dairy"
+  ],
+  "price": 469,
+  "prep_time_min": 20,
+  "rating": 4
+ },
+ {
+  "id": "D0067",
+  "restaurant_id": "R012",
+  "name": "Garlic Bread",
+  "cuisine": "pizza",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 0,
+  "allergens": [
+   "gluten",
+   "dairy"
+  ],
+  "price": 169,
+  "prep_time_min": 10,
+  "rating": 4.2
+ },
+ {
+  "id": "D0068",
+  "restaurant_id": "R012",
+  "name": "Peri Peri Fries",
+  "cuisine": "pizza",
+  "is_veg": true,
+  "is_jain": true,
+  "contains_egg": false,
+  "spice_level": 3,
+  "allergens": [],
+  "price": 149,
+  "prep_time_min": 8,
+  "rating": 4.4
+ },
+ {
+  "id": "D0069",
+  "restaurant_id": "R013",
+  "name": "Paneer Butter Masala",
+  "cuisine": "north indian",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 2,
+  "allergens": [
+   "dairy"
+  ],
+  "price": 260,
+  "prep_time_min": 20,
+  "rating": 4.6
+ },
+ {
+  "id": "D0070",
+  "restaurant_id": "R013",
+  "name": "Dal Makhani",
+  "cuisine": "north indian",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 1,
+  "allergens": [
+   "dairy"
+  ],
+  "price": 220,
+  "prep_time_min": 18,
+  "rating": 4.8
+ },
+ {
+  "id": "D0071",
+  "restaurant_id": "R013",
+  "name": "Chicken Tikka Masala",
+  "cuisine": "north indian",
+  "is_veg": false,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 3,
+  "allergens": [
+   "dairy"
+  ],
+  "price": 320,
+  "prep_time_min": 25,
+  "rating": 3.8
+ },
+ {
+  "id": "D0072",
+  "restaurant_id": "R013",
+  "name": "Jeera Rice",
+  "cuisine": "north indian",
+  "is_veg": true,
+  "is_jain": true,
+  "contains_egg": false,
+  "spice_level": 0,
+  "allergens": [],
+  "price": 150,
+  "prep_time_min": 10,
+  "rating": 4
+ },
+ {
+  "id": "D0073",
+  "restaurant_id": "R013",
+  "name": "Butter Naan",
+  "cuisine": "north indian",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 0,
+  "allergens": [
+   "gluten",
+   "dairy"
+  ],
+  "price": 60,
+  "prep_time_min": 8,
+  "rating": 4.2
+ },
+ {
+  "id": "D0074",
+  "restaurant_id": "R013",
+  "name": "Chana Masala",
+  "cuisine": "north indian",
+  "is_veg": true,
+  "is_jain": true,
+  "contains_egg": false,
+  "spice_level": 3,
+  "allergens": [],
+  "price": 200,
+  "prep_time_min": 15,
+  "rating": 4.4
+ },
+ {
+  "id": "D0075",
+  "restaurant_id": "R014",
+  "name": "Veg Hakka Noodles",
+  "cuisine": "chinese",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 2,
+  "allergens": [
+   "soy",
+   "gluten"
+  ],
+  "price": 180,
+  "prep_time_min": 15,
+  "rating": 4.6
+ },
+ {
+  "id": "D0076",
+  "restaurant_id": "R014",
+  "name": "Chilli Chicken",
+  "cuisine": "chinese",
+  "is_veg": false,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 4,
+  "allergens": [
+   "soy"
+  ],
+  "price": 260,
+  "prep_time_min": 18,
+  "rating": 4.8
+ },
+ {
+  "id": "D0077",
+  "restaurant_id": "R014",
+  "name": "Kung Pao Paneer",
+  "cuisine": "chinese",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 3,
+  "allergens": [
+   "peanut",
+   "dairy",
+   "soy"
+  ],
+  "price": 240,
+  "prep_time_min": 18,
+  "rating": 3.8
+ },
+ {
+  "id": "D0078",
+  "restaurant_id": "R014",
+  "name": "Egg Fried Rice",
+  "cuisine": "chinese",
+  "is_veg": false,
+  "is_jain": false,
+  "contains_egg": true,
+  "spice_level": 1,
+  "allergens": [
+   "egg",
+   "soy"
+  ],
+  "price": 190,
+  "prep_time_min": 12,
+  "rating": 4
+ },
+ {
+  "id": "D0079",
+  "restaurant_id": "R014",
+  "name": "Veg Manchurian",
+  "cuisine": "chinese",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 3,
+  "allergens": [
+   "soy",
+   "gluten"
+  ],
+  "price": 200,
+  "prep_time_min": 15,
+  "rating": 4.2
+ },
+ {
+  "id": "D0080",
+  "restaurant_id": "R014",
+  "name": "Prawn Dim Sum",
+  "cuisine": "chinese",
+  "is_veg": false,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 1,
+  "allergens": [
+   "shellfish",
+   "gluten"
+  ],
+  "price": 280,
+  "prep_time_min": 20,
+  "rating": 4.4
+ },
+ {
+  "id": "D0081",
+  "restaurant_id": "R015",
+  "name": "Hyderabadi Chicken Biryani",
+  "cuisine": "biryani",
+  "is_veg": false,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 3,
+  "allergens": [],
+  "price": 330,
+  "prep_time_min": 30,
+  "rating": 4.6
+ },
+ {
+  "id": "D0082",
+  "restaurant_id": "R015",
+  "name": "Veg Dum Biryani",
+  "cuisine": "biryani",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 2,
+  "allergens": [
+   "tree_nut"
+  ],
+  "price": 260,
+  "prep_time_min": 25,
+  "rating": 4.8
+ },
+ {
+  "id": "D0083",
+  "restaurant_id": "R015",
+  "name": "Mutton Biryani",
+  "cuisine": "biryani",
+  "is_veg": false,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 3,
+  "allergens": [],
+  "price": 420,
+  "prep_time_min": 35,
+  "rating": 3.8
+ },
+ {
+  "id": "D0084",
+  "restaurant_id": "R015",
+  "name": "Egg Biryani",
+  "cuisine": "biryani",
+  "is_veg": false,
+  "is_jain": false,
+  "contains_egg": true,
+  "spice_level": 2,
+  "allergens": [
+   "egg"
+  ],
+  "price": 250,
+  "prep_time_min": 25,
+  "rating": 4
+ },
+ {
+  "id": "D0085",
+  "restaurant_id": "R015",
+  "name": "Raita",
+  "cuisine": "biryani",
+  "is_veg": true,
+  "is_jain": true,
+  "contains_egg": false,
+  "spice_level": 0,
+  "allergens": [
+   "dairy"
+  ],
+  "price": 60,
+  "prep_time_min": 5,
+  "rating": 4.2
+ },
+ {
+  "id": "D0086",
+  "restaurant_id": "R016",
+  "name": "Margherita Pizza",
+  "cuisine": "pizza",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 0,
+  "allergens": [
+   "gluten",
+   "dairy"
+  ],
+  "price": 299,
+  "prep_time_min": 18,
+  "rating": 4.4
+ },
+ {
+  "id": "D0087",
+  "restaurant_id": "R016",
+  "name": "Spicy Paneer Pizza",
+  "cuisine": "pizza",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 3,
+  "allergens": [
+   "gluten",
+   "dairy"
+  ],
+  "price": 399,
+  "prep_time_min": 20,
+  "rating": 4.6
+ },
+ {
+  "id": "D0088",
+  "restaurant_id": "R016",
+  "name": "Pepperoni Pizza",
+  "cuisine": "pizza",
+  "is_veg": false,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 2,
+  "allergens": [
+   "gluten",
+   "dairy"
+  ],
+  "price": 449,
+  "prep_time_min": 20,
+  "rating": 4.8
+ },
+ {
+  "id": "D0089",
+  "restaurant_id": "R016",
+  "name": "Garlic Bread",
+  "cuisine": "pizza",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 0,
+  "allergens": [
+   "gluten",
+   "dairy"
+  ],
+  "price": 149,
+  "prep_time_min": 10,
+  "rating": 3.8
+ },
+ {
+  "id": "D0090",
+  "restaurant_id": "R016",
+  "name": "Peri Peri Fries",
+  "cuisine": "pizza",
+  "is_veg": true,
+  "is_jain": true,
+  "contains_egg": false,
+  "spice_level": 3,
+  "allergens": [],
+  "price": 129,
+  "prep_time_min": 8,
+  "rating": 4
+ },
+ {
+  "id": "D0091",
+  "restaurant_id": "R017",
+  "name": "Masala Dosa",
+  "cuisine": "south indian",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 2,
+  "allergens": [],
+  "price": 130,
+  "prep_time_min": 12,
+  "rating": 4.2
+ },
+ {
+  "id": "D0092",
+  "restaurant_id": "R017",
+  "name": "Idli Sambar",
+  "cuisine": "south indian",
+  "is_veg": true,
+  "is_jain": true,
+  "contains_egg": false,
+  "spice_level": 1,
+  "allergens": [],
+  "price": 100,
+  "prep_time_min": 10,
+  "rating": 4.4
+ },
+ {
+  "id": "D0093",
+  "restaurant_id": "R017",
+  "name": "Chettinad Chicken",
+  "cuisine": "south indian",
+  "is_veg": false,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 4,
+  "allergens": [],
+  "price": 300,
+  "prep_time_min": 25,
+  "rating": 4.6
+ },
+ {
+  "id": "D0094",
+  "restaurant_id": "R017",
+  "name": "Medu Vada",
+  "cuisine": "south indian",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 1,
+  "allergens": [],
+  "price": 90,
+  "prep_time_min": 10,
+  "rating": 4.8
+ },
+ {
+  "id": "D0095",
+  "restaurant_id": "R017",
+  "name": "Peanut Chutney Rice",
+  "cuisine": "south indian",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 2,
+  "allergens": [
+   "peanut"
+  ],
+  "price": 150,
+  "prep_time_min": 12,
+  "rating": 3.8
+ },
+ {
+  "id": "D0096",
+  "restaurant_id": "R017",
+  "name": "Curd Rice",
+  "cuisine": "south indian",
+  "is_veg": true,
+  "is_jain": true,
+  "contains_egg": false,
+  "spice_level": 0,
+  "allergens": [
+   "dairy"
+  ],
+  "price": 120,
+  "prep_time_min": 8,
+  "rating": 4
+ },
+ {
+  "id": "D0097",
+  "restaurant_id": "R018",
+  "name": "Veg Hakka Noodles",
+  "cuisine": "chinese",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 2,
+  "allergens": [
+   "soy",
+   "gluten"
+  ],
+  "price": 190,
+  "prep_time_min": 15,
+  "rating": 4.2
+ },
+ {
+  "id": "D0098",
+  "restaurant_id": "R018",
+  "name": "Chilli Chicken",
+  "cuisine": "chinese",
+  "is_veg": false,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 4,
+  "allergens": [
+   "soy"
+  ],
+  "price": 270,
+  "prep_time_min": 18,
+  "rating": 4.4
+ },
+ {
+  "id": "D0099",
+  "restaurant_id": "R018",
+  "name": "Kung Pao Paneer",
+  "cuisine": "chinese",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 3,
+  "allergens": [
+   "peanut",
+   "dairy",
+   "soy"
+  ],
+  "price": 250,
+  "prep_time_min": 18,
+  "rating": 4.6
+ },
+ {
+  "id": "D0100",
+  "restaurant_id": "R018",
+  "name": "Egg Fried Rice",
+  "cuisine": "chinese",
+  "is_veg": false,
+  "is_jain": false,
+  "contains_egg": true,
+  "spice_level": 1,
+  "allergens": [
+   "egg",
+   "soy"
+  ],
+  "price": 200,
+  "prep_time_min": 12,
+  "rating": 4.8
+ },
+ {
+  "id": "D0101",
+  "restaurant_id": "R018",
+  "name": "Veg Manchurian",
+  "cuisine": "chinese",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 3,
+  "allergens": [
+   "soy",
+   "gluten"
+  ],
+  "price": 210,
+  "prep_time_min": 15,
+  "rating": 3.8
+ },
+ {
+  "id": "D0102",
+  "restaurant_id": "R018",
+  "name": "Prawn Dim Sum",
+  "cuisine": "chinese",
+  "is_veg": false,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 1,
+  "allergens": [
+   "shellfish",
+   "gluten"
+  ],
+  "price": 290,
+  "prep_time_min": 20,
+  "rating": 4
+ },
+ {
+  "id": "D0103",
+  "restaurant_id": "R019",
+  "name": "Hyderabadi Chicken Biryani",
+  "cuisine": "biryani",
+  "is_veg": false,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 3,
+  "allergens": [],
+  "price": 340,
+  "prep_time_min": 30,
+  "rating": 4.2
+ },
+ {
+  "id": "D0104",
+  "restaurant_id": "R019",
+  "name": "Veg Dum Biryani",
+  "cuisine": "biryani",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 2,
+  "allergens": [
+   "tree_nut"
+  ],
+  "price": 270,
+  "prep_time_min": 25,
+  "rating": 4.4
+ },
+ {
+  "id": "D0105",
+  "restaurant_id": "R019",
+  "name": "Mutton Biryani",
+  "cuisine": "biryani",
+  "is_veg": false,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 3,
+  "allergens": [],
+  "price": 430,
+  "prep_time_min": 35,
+  "rating": 4.6
+ },
+ {
+  "id": "D0106",
+  "restaurant_id": "R019",
+  "name": "Egg Biryani",
+  "cuisine": "biryani",
+  "is_veg": false,
+  "is_jain": false,
+  "contains_egg": true,
+  "spice_level": 2,
+  "allergens": [
+   "egg"
+  ],
+  "price": 260,
+  "prep_time_min": 25,
+  "rating": 4.8
+ },
+ {
+  "id": "D0107",
+  "restaurant_id": "R019",
+  "name": "Raita",
+  "cuisine": "biryani",
+  "is_veg": true,
+  "is_jain": true,
+  "contains_egg": false,
+  "spice_level": 0,
+  "allergens": [
+   "dairy"
+  ],
+  "price": 70,
+  "prep_time_min": 5,
+  "rating": 3.8
+ },
+ {
+  "id": "D0108",
+  "restaurant_id": "R020",
+  "name": "Margherita Pizza",
+  "cuisine": "pizza",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 0,
+  "allergens": [
+   "gluten",
+   "dairy"
+  ],
+  "price": 309,
+  "prep_time_min": 18,
+  "rating": 4
+ },
+ {
+  "id": "D0109",
+  "restaurant_id": "R020",
+  "name": "Spicy Paneer Pizza",
+  "cuisine": "pizza",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 3,
+  "allergens": [
+   "gluten",
+   "dairy"
+  ],
+  "price": 409,
+  "prep_time_min": 20,
+  "rating": 4.2
+ },
+ {
+  "id": "D0110",
+  "restaurant_id": "R020",
+  "name": "Pepperoni Pizza",
+  "cuisine": "pizza",
+  "is_veg": false,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 2,
+  "allergens": [
+   "gluten",
+   "dairy"
+  ],
+  "price": 459,
+  "prep_time_min": 20,
+  "rating": 4.4
+ },
+ {
+  "id": "D0111",
+  "restaurant_id": "R020",
+  "name": "Garlic Bread",
+  "cuisine": "pizza",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 0,
+  "allergens": [
+   "gluten",
+   "dairy"
+  ],
+  "price": 159,
+  "prep_time_min": 10,
+  "rating": 4.6
+ },
+ {
+  "id": "D0112",
+  "restaurant_id": "R020",
+  "name": "Peri Peri Fries",
+  "cuisine": "pizza",
+  "is_veg": true,
+  "is_jain": true,
+  "contains_egg": false,
+  "spice_level": 3,
+  "allergens": [],
+  "price": 139,
+  "prep_time_min": 8,
+  "rating": 4.8
+ },
+ {
+  "id": "D0113",
+  "restaurant_id": "R021",
+  "name": "Paneer Butter Masala",
+  "cuisine": "north indian",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 2,
+  "allergens": [
+   "dairy"
+  ],
+  "price": 280,
+  "prep_time_min": 20,
+  "rating": 3.8
+ },
+ {
+  "id": "D0114",
+  "restaurant_id": "R021",
+  "name": "Dal Makhani",
+  "cuisine": "north indian",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 1,
+  "allergens": [
+   "dairy"
+  ],
+  "price": 240,
+  "prep_time_min": 18,
+  "rating": 4
+ },
+ {
+  "id": "D0115",
+  "restaurant_id": "R021",
+  "name": "Chicken Tikka Masala",
+  "cuisine": "north indian",
+  "is_veg": false,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 3,
+  "allergens": [
+   "dairy"
+  ],
+  "price": 340,
+  "prep_time_min": 25,
+  "rating": 4.2
+ },
+ {
+  "id": "D0116",
+  "restaurant_id": "R021",
+  "name": "Jeera Rice",
+  "cuisine": "north indian",
+  "is_veg": true,
+  "is_jain": true,
+  "contains_egg": false,
+  "spice_level": 0,
+  "allergens": [],
+  "price": 170,
+  "prep_time_min": 10,
+  "rating": 4.4
+ },
+ {
+  "id": "D0117",
+  "restaurant_id": "R021",
+  "name": "Butter Naan",
+  "cuisine": "north indian",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 0,
+  "allergens": [
+   "gluten",
+   "dairy"
+  ],
+  "price": 80,
+  "prep_time_min": 8,
+  "rating": 4.6
+ },
+ {
+  "id": "D0118",
+  "restaurant_id": "R021",
+  "name": "Chana Masala",
+  "cuisine": "north indian",
+  "is_veg": true,
+  "is_jain": true,
+  "contains_egg": false,
+  "spice_level": 3,
+  "allergens": [],
+  "price": 220,
+  "prep_time_min": 15,
+  "rating": 4.8
+ },
+ {
+  "id": "D0119",
+  "restaurant_id": "R022",
+  "name": "Masala Dosa",
+  "cuisine": "south indian",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 2,
+  "allergens": [],
+  "price": 140,
+  "prep_time_min": 12,
+  "rating": 3.8
+ },
+ {
+  "id": "D0120",
+  "restaurant_id": "R022",
+  "name": "Idli Sambar",
+  "cuisine": "south indian",
+  "is_veg": true,
+  "is_jain": true,
+  "contains_egg": false,
+  "spice_level": 1,
+  "allergens": [],
+  "price": 110,
+  "prep_time_min": 10,
+  "rating": 4
+ },
+ {
+  "id": "D0121",
+  "restaurant_id": "R022",
+  "name": "Chettinad Chicken",
+  "cuisine": "south indian",
+  "is_veg": false,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 4,
+  "allergens": [],
+  "price": 310,
+  "prep_time_min": 25,
+  "rating": 4.2
+ },
+ {
+  "id": "D0122",
+  "restaurant_id": "R022",
+  "name": "Medu Vada",
+  "cuisine": "south indian",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 1,
+  "allergens": [],
+  "price": 100,
+  "prep_time_min": 10,
+  "rating": 4.4
+ },
+ {
+  "id": "D0123",
+  "restaurant_id": "R022",
+  "name": "Peanut Chutney Rice",
+  "cuisine": "south indian",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 2,
+  "allergens": [
+   "peanut"
+  ],
+  "price": 160,
+  "prep_time_min": 12,
+  "rating": 4.6
+ },
+ {
+  "id": "D0124",
+  "restaurant_id": "R022",
+  "name": "Curd Rice",
+  "cuisine": "south indian",
+  "is_veg": true,
+  "is_jain": true,
+  "contains_egg": false,
+  "spice_level": 0,
+  "allergens": [
+   "dairy"
+  ],
+  "price": 130,
+  "prep_time_min": 8,
+  "rating": 4.8
+ },
+ {
+  "id": "D0125",
+  "restaurant_id": "R023",
+  "name": "Veg Hakka Noodles",
+  "cuisine": "chinese",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 2,
+  "allergens": [
+   "soy",
+   "gluten"
+  ],
+  "price": 200,
+  "prep_time_min": 15,
+  "rating": 3.8
+ },
+ {
+  "id": "D0126",
+  "restaurant_id": "R023",
+  "name": "Chilli Chicken",
+  "cuisine": "chinese",
+  "is_veg": false,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 4,
+  "allergens": [
+   "soy"
+  ],
+  "price": 280,
+  "prep_time_min": 18,
+  "rating": 4
+ },
+ {
+  "id": "D0127",
+  "restaurant_id": "R023",
+  "name": "Kung Pao Paneer",
+  "cuisine": "chinese",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 3,
+  "allergens": [
+   "peanut",
+   "dairy",
+   "soy"
+  ],
+  "price": 260,
+  "prep_time_min": 18,
+  "rating": 4.2
+ },
+ {
+  "id": "D0128",
+  "restaurant_id": "R023",
+  "name": "Egg Fried Rice",
+  "cuisine": "chinese",
+  "is_veg": false,
+  "is_jain": false,
+  "contains_egg": true,
+  "spice_level": 1,
+  "allergens": [
+   "egg",
+   "soy"
+  ],
+  "price": 210,
+  "prep_time_min": 12,
+  "rating": 4.4
+ },
+ {
+  "id": "D0129",
+  "restaurant_id": "R023",
+  "name": "Veg Manchurian",
+  "cuisine": "chinese",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 3,
+  "allergens": [
+   "soy",
+   "gluten"
+  ],
+  "price": 220,
+  "prep_time_min": 15,
+  "rating": 4.6
+ },
+ {
+  "id": "D0130",
+  "restaurant_id": "R023",
+  "name": "Prawn Dim Sum",
+  "cuisine": "chinese",
+  "is_veg": false,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 1,
+  "allergens": [
+   "shellfish",
+   "gluten"
+  ],
+  "price": 300,
+  "prep_time_min": 20,
+  "rating": 4.8
+ },
+ {
+  "id": "D0131",
+  "restaurant_id": "R024",
+  "name": "Hyderabadi Chicken Biryani",
+  "cuisine": "biryani",
+  "is_veg": false,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 3,
+  "allergens": [],
+  "price": 350,
+  "prep_time_min": 30,
+  "rating": 3.8
+ },
+ {
+  "id": "D0132",
+  "restaurant_id": "R024",
+  "name": "Veg Dum Biryani",
+  "cuisine": "biryani",
+  "is_veg": true,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 2,
+  "allergens": [
+   "tree_nut"
+  ],
+  "price": 280,
+  "prep_time_min": 25,
+  "rating": 4
+ },
+ {
+  "id": "D0133",
+  "restaurant_id": "R024",
+  "name": "Mutton Biryani",
+  "cuisine": "biryani",
+  "is_veg": false,
+  "is_jain": false,
+  "contains_egg": false,
+  "spice_level": 3,
+  "allergens": [],
+  "price": 440,
+  "prep_time_min": 35,
+  "rating": 4.2
+ },
+ {
+  "id": "D0134",
+  "restaurant_id": "R024",
+  "name": "Egg Biryani",
+  "cuisine": "biryani",
+  "is_veg": false,
+  "is_jain": false,
+  "contains_egg": true,
+  "spice_level": 2,
+  "allergens": [
+   "egg"
+  ],
+  "price": 270,
+  "prep_time_min": 25,
+  "rating": 4.4
+ },
+ {
+  "id": "D0135",
+  "restaurant_id": "R024",
+  "name": "Raita",
+  "cuisine": "biryani",
+  "is_veg": true,
+  "is_jain": true,
+  "contains_egg": false,
+  "spice_level": 0,
+  "allergens": [
+   "dairy"
+  ],
+  "price": 80,
+  "prep_time_min": 5,
+  "rating": 4.6
+ }
+]

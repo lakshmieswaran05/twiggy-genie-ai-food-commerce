@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#123d2c">
+    <meta name="description" content="Twiggy Genie - Your AI-powered food ordering assistant. Discover, personalize and order food through AI.">
+
+    <title>Twiggy Genie | AI Food Commerce</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="top">
+
+        <div class="brand">
+            <span class="logo">T</span>
+
+            <div class="brand-text">
+                <span class="brand-name">Twiggy <b>Genie</b></span>
+                <span class="brand-tagline">AI FOOD EXPERIENCE</span>
+            </div>
+        </div>
+
+        <div class="header-right">
+            <span class="online-indicator">
+                <span class="online-dot"></span>
+                AI Assistant Online
+            </span>
+
+            <div id="who" class="who"></div>
+        </div>
+
+    </header>
+
+
+    <!-- AUTHENTICATION -->
+    <section id="auth" class="auth hidden">
+
+        <div class="auth-visual">
+
+            <div class="visual-content">
+
+                <span class="eyebrow">WELCOME TO THE FUTURE OF FOOD</span>
+
+                <h1>
+                    Your cravings.<br>
+                    <span>Your Genie.</span>
+                </h1>
+
+                <p>
+                    Discover delicious food, find your perfect match
+                    and order smarter with your personal AI food assistant.
+                </p>
+
+                <div class="visual-features">
+
+                    <div class="visual-feature">
+                        <span>✦</span>
+                        Personalized food discovery
+                    </div>
+
+                    <div class="visual-feature">
+                        <span>✦</span>
+                        Smart dietary preferences
+                    </div>
+
+                    <div class="visual-feature">
+                        <span>✦</span>
+                        AI-powered ordering
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="visual-decoration decoration-one"></div>
+            <div class="visual-decoration decoration-two"></div>
+
+            <div class="visual-bottom">
+                GOOD FOOD. SMARTER CHOICES.
+            </div>
+
+        </div>
+
+
+        <div class="auth-panel">
+
+            <div class="auth-box">
+
+                <div class="auth-mobile-brand">
+                    <span class="logo">T</span>
+                    <span>Twiggy <b>Genie</b></span>
+                </div>
+
+                <span class="eyebrow">YOUR PERSONAL FOOD ASSISTANT</span>
+
+                <h2>Let's get started.</h2>
+
+                <p class="muted">
+                    Sign in to discover your next favourite meal.
+                </p>
+
+
+                <div class="tabs">
+
+                    <button type="button" data-tab="login" class="active">
+                        Log in
+                    </button>
+
+                    <button type="button" data-tab="signup">
+                        Create account
+                    </button>
+
+                </div>
+
+
+                <!-- LOGIN FORM -->
+                <form id="loginForm">
+
+                    <label>
+                        Email address
+
+                        <input
+                            name="email"
+                            type="email"
+                            placeholder="you@example.com"
+                            required
+                            autocomplete="username"
+                        >
+                    </label>
+
+                    <label>
+                        Password
+
+                        <input
+                            name="password"
+                            type="password"
+                            placeholder="Enter your password"
+                            required
+                            autocomplete="current-password"
+                        >
+                    </label>
+
+                    <button class="primary auth-submit">
+                        Log in to Twiggy Genie
+                        <span>→</span>
+                    </button>
+
+                </form>
+
+
+                <!-- SIGNUP FORM -->
+                <form id="signupForm" class="hidden">
+
+                    <label>
+                        Your name
+
+                        <input
+                            name="name"
+                            type="text"
+                            placeholder="Enter your name"
+                            required
+                        >
+                    </label>
+
+                    <label>
+                        Email address
+
+                        <input
+                            name="email"
+                            type="email"
+                            placeholder="you@example.com"
+                            required
+                            autocomplete="username"
+                        >
+                    </label>
+
+                    <label>
+                        Password
+
+                        <input
+                            name="password"
+                            type="password"
+                            placeholder="Minimum 8 characters"
+                            minlength="8"
+                            required
+                            autocomplete="new-password"
+                        >
+                    </label>
+
+                    <fieldset id="signupProfile"></fieldset>
+
+                    <button class="primary auth-submit">
+                        Create my account
+                        <span>→</span>
+                    </button>
+
+                </form>
+
+
+                <div class="demo-section">
+                    <span>Just exploring?</span>
+                    <a href="#" id="demo">Try a demo account →</a>
+                </div>
+
+                <p id="authError" class="error"></p>
+
+                <div class="auth-footer">
+                    Powered by intelligent food discovery
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- MAIN APPLICATION -->
+    <main id="app" class="app hidden">
+
+
+        <!-- MAIN CHAT AREA -->
+        <section class="chat card">
+
+
+            <!-- CHAT HEADER -->
+            <div class="chat-header">
+
+                <div class="genie-profile">
+
+                    <div class="genie-avatar">
+                        ✦
+                        <span class="avatar-status"></span>
+                    </div>
+
+                    <div>
+                        <h2>Genie Assistant</h2>
+
+                        <span class="assistant-status">
+                            <span class="online-dot"></span>
+                            Ready to help you
+                        </span>
+                    </div>
+
+                </div>
+
+
+                <div class="chat-header-right">
+
+                    <span class="powered-label">
+                        AI POWERED
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- CHAT MESSAGES -->
+            <div id="log" class="log" aria-live="polite">
+
+            </div>
+
+
+            <!-- SUGGESTION CHIPS -->
+            <div class="suggestion-section">
+
+                <div class="suggestion-heading">
+                    TRY ASKING
+                </div>
+
+                <div class="chips" id="chips"></div>
+
+            </div>
+
+
+            <!-- MESSAGE COMPOSER -->
+            <form id="chatForm" class="composer">
+
+                <div class="composer-input-wrap">
+
+                    <span class="composer-icon">✦</span>
+
+                    <input
+                        id="msg"
+                        autocomplete="off"
+                        placeholder="Tell Genie what you're craving..."
+                        aria-label="Message Genie"
+                    >
+
+                </div>
+
+                <button class="primary send-button" id="send">
+                    <span>Send</span>
+                    <span class="send-arrow">➤</span>
+                </button>
+
+            </form>
+
+
+            <div class="chat-disclaimer">
+                Genie helps you discover food. Orders are placed only with your confirmation.
+            </div>
+
+        </section>
+
+
+
+        <!-- RIGHT SIDEBAR -->
+        <aside class="side">
+
+
+            <!-- CART -->
+            <section class="card side-card">
+
+                <div class="side-heading">
+
+                    <div>
+                        <span class="section-eyebrow">YOUR SELECTION</span>
+                        <h2>Shopping Cart</h2>
+                    </div>
+
+                    <div class="side-icon cart-icon">
+                        🛒
+                    </div>
+
+                </div>
+
+                <div id="cart" class="cart-content muted">
+                    Your cart is empty.
+                </div>
+
+            </section>
+
+
+
+            <!-- ORDERS -->
+            <section class="card side-card">
+
+                <div class="side-heading">
+
+                    <div>
+                        <span class="section-eyebrow">ORDER ACTIVITY</span>
+                        <h2>Your Orders</h2>
+                    </div>
+
+                    <div class="side-icon order-icon">
+                        📦
+                    </div>
+
+                </div>
+
+                <div id="orders" class="orders-content muted">
+                    No orders yet.
+                </div>
+
+            </section>
+
+
+
+            <!-- PROFILE -->
+            <section class="card side-card">
+
+                <details>
+
+                    <summary class="side-heading">
+
+                        <div>
+                            <span class="section-eyebrow">PERSONALIZATION</span>
+                            <h2>Food Preferences</h2>
+                        </div>
+
+                        <div class="side-icon profile-icon">
+                            ⚙
+                        </div>
+
+                    </summary>
+
+                    <div class="details-content">
+
+                        <p class="muted small">
+                            Update your dietary preferences and profile.
+                        </p>
+
+                        <form id="profileForm">
+
+                            <fieldset id="editProfile"></fieldset>
+
+                            <button type="submit" class="primary profile-save">
+                                Save preferences
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </details>
+
+            </section>
+
+
+
+            <!-- MCP INTEGRATION -->
+            <section class="card side-card integration-card">
+
+                <details>
+
+                    <summary class="side-heading">
+
+                        <div>
+                            <span class="section-eyebrow">CONNECTIVITY</span>
+                            <h2>AI Integrations</h2>
+                        </div>
+
+                        <div class="side-icon integration-icon">
+                            ✧
+                        </div>
+
+                    </summary>
+
+                    <div class="details-content">
+
+                        <div class="integration-status">
+                            <span class="online-dot"></span>
+                            MCP Endpoint
+                        </div>
+
+                        <p class="small muted">
+                            Connect Twiggy Genie with compatible AI assistants
+                            through its Model Context Protocol endpoint.
+                        </p>
+
+                        <p class="small endpoint-label">
+                            YOUR MCP ENDPOINT
+                        </p>
+
+                        <code id="mcpUrl" class="endpoint-code"></code>
+
+                        <p class="small muted">
+                            Example configuration for Cursor:
+                        </p>
+
+                        <pre id="mcpConfig" class="small"></pre>
+
+                        <button id="copyToken" type="button" class="copy-button">
+                            Copy my token
+                        </button>
+
+                    </div>
+
+                </details>
+
+            </section>
+
+
+            <!-- FOOTER -->
+            <div class="sidebar-footer">
+
+                <div class="footer-brand">
+                    <span class="footer-logo">T</span>
+                    Twiggy Genie
+                </div>
+
+                <p>Intelligence meets deliciousness.</p>
+
+            </div>
+
+
+        </aside>
+
+    </main>
+
+
+    <!-- APPLICATION SCRIPT -->
+    <script type="module" src="/app.js"></script>
+
+</body>
+</html>

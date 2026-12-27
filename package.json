@@ -1,0 +1,29 @@
+{
+  "name": "twiggy-genie",
+  "version": "1.0.0",
+  "description": "AI-powered food commerce platform enabling restaurant discovery, personalized recommendations and food ordering through AI assistants using MCP.",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.test.js",
+    "eval": "node eval/run.js",
+    "seed": "node scripts/make-sample-data.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lakshmieswaran05/twiggy-genie-ai-food-commerce.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lakshmieswaran05/twiggy-genie-ai-food-commerce/issues"
+  },
+  "homepage": "https://github.com/lakshmieswaran05/twiggy-genie-ai-food-commerce#readme",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "pg": "^8.23.1",
+    "zod": "^4.6.7"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "private": true
+}
